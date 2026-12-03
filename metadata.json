@@ -1,0 +1,8 @@
+{
+  "name": "Remix SkyFiles",
+  "description": "Modern Android file manager with local storage, SMB, WebDAV, FTP, SFTP, LAN network scanner, cloud integration, and rich visual customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
